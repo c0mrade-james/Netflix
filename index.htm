@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone | Premium</title>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- SEO Tags -->
+    <meta name="description"
+        content="A pixel-perfect, premium Netflix UI clone built with vanilla HTML and CSS. Featuring smooth animations and a responsive layout.">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="nav" id="nav">
+        <div class="nav__left">
+            <img class="nav__logo" src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"
+                alt="Netflix Logo" />
+            <ul class="nav__links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">TV Shows</a></li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">New & Popular</a></li>
+                <li><a href="#">My List</a></li>
+                <li><a href="#">Browse by Languages</a></li>
+            </ul>
+        </div>
+        <div class="nav__right">
+            <i class="fas fa-search nav__icon"></i>
+            <span class="nav__text">Kids</span>
+            <i class="fas fa-bell nav__icon"></i>
+            <div class="nav__avatar-container">
+                <img class="nav__avatar" src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png"
+                    alt="User Profile" />
+                <i class="fas fa-caret-down"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero / Banner Section -->
+    <header class="banner"
+        style="background-image: url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=2525&auto=format&fit=crop');">
+        <div class="banner__contents">
+            <!-- Netflix Original Tag -->
+            <div class="banner__n-series">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="N"
+                    class="n-logo"
+                    style="width: 15px; transform: scale(1.5) translateX(-5px); clip-path: inset(0 75% 0 0);" />
+                <span>SERIES</span>
+            </div>
+
+            <h1 class="banner__title">Stranger Things</h1>
+
+            <h1 class="banner__description">
+                When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying
+                supernatural forces, and one strange little girl.
+            </h1>
+
+            <div class="banner__buttons">
+                <button class="banner__button banner__button--play">
+                    <i class="fas fa-play"></i> Play
+                </button>
+                <button class="banner__button banner__button--info">
+                    <i class="fas fa-info-circle"></i> More Info
+                </button>
+            </div>
+        </div>
+        <div class="banner--fadeBottom"></div>
+    </header>
+
+    <!-- Main Content Area with Rows -->
+    <main class="main-content">
+        <!-- Netflix Originals Row -->
+        <div class="row">
+            <h2>Netflix Originals</h2>
+            <div class="row__posters">
+                <img class="row__poster row__posterLarge"
+                    src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?w=500&auto=format&fit=crop&q=60-BROKEN"
+                    alt="Stranger Things" />
+                <img class="row__poster row__posterLarge"
+                    src="https://images.unsplash.com/photo-1531259683007-016a7b628fc3?w=500&auto=format&fit=crop&q=60-BROKEN"
+                    alt="The Witcher" />
+                <img class="row__poster row__posterLarge"
+                    src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?w=500&auto=format&fit=crop&q=60-BROKEN"
+                    alt="Wednesday" />
+                <img class="row__poster row__posterLarge"
+                    src="https://images.unsplash.com/photo-1535016120720-40c746a65652?w=500&auto=format&fit=crop&q=60"
+                    alt="Money Heist" />
+                <img class="row__poster row__posterLarge"
+                    src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?w=500&auto=format&fit=crop&q=60"
+                    alt="Dark" />
+                <img class="row__poster row__posterLarge"
+                    src="https://images.unsplash.com/photo-1585647347384-2593bc35786b?w=500&auto=format&fit=crop&q=60"
+                    alt="Squid Game" />
+                <img class="row__poster row__posterLarge"
+                    src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=500&auto=format&fit=crop&q=60"
+                    alt="Black Mirror" />
+                <img class="row__poster row__posterLarge"
+                    src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500&auto=format&fit=crop&q=60"
+                    alt="The Crown" />
+                <img class="row__poster row__posterLarge"
+                    src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?w=500&auto=format&fit=crop&q=60"
+                    alt="Narcos" />
+            </div>
+        </div>
+
+        <!-- Trending Now Row -->
+        <div class="row">
+            <h2>Trending Now</h2>
+            <div class="row__posters">
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=500&auto=format&fit=crop&q=60-BROKEN"
+                    alt="Fifty Shades of Grey" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=500&auto=format&fit=crop&q=60-BROKEN"
+                    alt="Fifty Shades Darker" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=500&auto=format&fit=crop&q=60-BROKEN"
+                    alt="Fifty Shades Freed" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=500&auto=format&fit=crop&q=60"
+                    alt="Oppenheimer" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1505686994907-6a457ee4ab5d?w=500&auto=format&fit=crop&q=60"
+                    alt="Barbie" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1616530940355-351fabd9524b?w=500&auto=format&fit=crop&q=60"
+                    alt="Dune: Part Two" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1585951237318-9ea5e175b891?w=500&auto=format&fit=crop&q=60"
+                    alt="Interstellar" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1595769816263-9b900be11ec4?w=500&auto=format&fit=crop&q=60"
+                    alt="Inception" />
+            </div>
+        </div>
+
+        <!-- Top Rated Row -->
+        <div class="row">
+            <h2>Top Rated</h2>
+            <div class="row__posters">
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?w=500&auto=format&fit=crop&q=60"
+                    alt="The Godfather" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1510070009289-b5bc34383727?w=500&auto=format&fit=crop&q=60"
+                    alt="The Shawshank Redemption" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&auto=format&fit=crop&q=60"
+                    alt="The Dark Knight" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=500&auto=format&fit=crop&q=60"
+                    alt="Pulp Fiction" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1501432377862-3d0432b87a14?w=500&auto=format&fit=crop&q=60"
+                    alt="Forrest Gump" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?w=500&auto=format&fit=crop&q=60"
+                    alt="Fight Club" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500&auto=format&fit=crop&q=60"
+                    alt="Goodfellas" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1572590285040-ddafcca9eebc?w=500&auto=format&fit=crop&q=60"
+                    alt="The Matrix" />
+            </div>
+        </div>
+
+        <!-- Action Movies Row -->
+        <div class="row">
+            <h2>Action Movies</h2>
+            <div class="row__posters">
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1524855598688-6677fddbaae6?w=500&auto=format&fit=crop&q=60"
+                    alt="John Wick 4" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&auto=format&fit=crop&q=60"
+                    alt="Top Gun: Maverick" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1612404730960-5c71577fca11?w=500&auto=format&fit=crop&q=60"
+                    alt="Mad Max: Fury Road" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1559583109-3e7968136c99?w=500&auto=format&fit=crop&q=60"
+                    alt="The Batman" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1430032961811-1335029a1b80?w=500&auto=format&fit=crop&q=60"
+                    alt="Spider-Man: Across the Spider-Verse" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1543536448-d209d2d13a1c?w=500&auto=format&fit=crop&q=60"
+                    alt="Avengers: Endgame" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1560155016-bd4879ae8f21?w=500&auto=format&fit=crop&q=60"
+                    alt="Gladiator" />
+                <img class="row__poster"
+                    src="https://images.unsplash.com/photo-1509653087866-91f6c2ab59f2?w=500&auto=format&fit=crop&q=60"
+                    alt="Terminator 2" />
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__socials">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-youtube"></i>
+        </div>
+        <ul class="footer__links">
+            <li><a href="#">Audio Description</a></li>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Gift Cards</a></li>
+            <li><a href="#">Media Center</a></li>
+            <li><a href="#">Investor Relations</a></li>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Legal Notices</a></li>
+            <li><a href="#">Cookie Preferences</a></li>
+            <li><a href="#">Corporate Information</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+        <button class="footer__btn">Service Code</button>
+        <p class="footer__copyright">&copy; 1997-2026 Netflix, Inc.</p>
+    </footer>
+
+    <!-- Script for sticky nav -->
+    <script>
+        const nav = document.getElementById('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                nav.classList.add('nav__black');
+            } else {
+                nav.classList.remove('nav__black');
+            }
+        });
+    </script>
+</body>
+
+</html>
